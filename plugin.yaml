@@ -1,0 +1,9 @@
+name: kanban-ops
+version: 0.1.0
+description: "Operations guardrails for the Hermes kanban board: auto four-line handoff drafts on completion, workspace self-healing for cards whose worktree vanished, and a board-level quota circuit breaker. Hooks + one CLI command, no core changes."
+author: "doubao-main (运煤宝 / coal-station operations)"
+provides_hooks:
+  - kanban_task_completed
+  - kanban_task_claimed
+provides_commands:
+  - kanban-ops
